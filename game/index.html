@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tea House Duel — Chengdu Card Battle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div class="lantern left"></div>
+  <div class="lantern right"></div>
+
+  <header id="topbar">
+    <div class="brand">🍵 TEA HOUSE DUEL</div>
+    <div id="scoreboard">
+      <span class="side you">YOU <b id="you-points">0</b></span>
+      <span id="round-pips" title="Rounds won, best of 3"></span>
+      <span class="side bao"><b id="bao-points">0</b> MASTER BAO 🐼</span>
+    </div>
+    <div class="top-actions">
+      <button id="sound-btn" title="Toggle sound">🔊</button>
+      <button id="restart-btn" title="Restart match">↻</button>
+    </div>
+  </header>
+  <div id="rule-strip">🌶 Chili win pays ×2 · 🍵 Tea loss shields (rival banks 0) · 🐼 Panda wild · Win 2 rounds to take the house</div>
+
+  <section id="opponent-row">
+    <div id="bao-box">
+      <div id="bao-face" aria-label="Master Bao the panda"></div>
+      <div>
+        <div id="bao-name">MASTER BAO</div>
+        <div id="bao-intent">“Sit. Drink. Lose politely.”</div>
+      </div>
+    </div>
+    <div id="bao-hand" aria-label="Master Bao's hand"></div>
+    <div id="deck-box"><div class="deck-card">茶</div><div id="trick-label">TRICK 1 / 5</div></div>
+  </section>
+
+  <section id="table">
+    <div class="played-slot" id="bao-played"><span class="slot-label">BAO PLAYS</span></div>
+    <div id="versus">
+      <div id="vs-badge">VS</div>
+      <div id="banner">Your move — pick a card</div>
+      <div id="stakes"></div>
+    </div>
+    <div class="played-slot" id="you-played"><span class="slot-label">YOU PLAY</span></div>
+  </section>
+
+  <section id="player-row">
+    <div id="you-box">
+      <div id="you-name">YOU · GUEST OF HONOUR</div>
+      <div id="you-hint">Click a card, or press 1–5</div>
+    </div>
+    <div id="your-hand" aria-label="Your hand"></div>
+  </section>
+
+  <div id="overlay"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
